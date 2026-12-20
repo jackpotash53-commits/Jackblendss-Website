@@ -33,7 +33,7 @@ export default function About() {
 
             {/* Stat line at bottom of photos column */}
             <p className="font-display text-[clamp(18px,3vw,24px)] font-bold uppercase text-black tracking-wide mt-auto pt-6">
-              80+ Five-Star Reviews &nbsp;·&nbsp; 500+ Haircuts &nbsp;·&nbsp; A College Kid Who Knows What a College Kid Wants.
+              130+ Five-Star Reviews &nbsp;·&nbsp; 500+ Haircuts &nbsp;·&nbsp; A College Kid Who Knows What a College Kid Wants.
             </p>
           </div>
 
