@@ -80,7 +80,7 @@ export default function Home() {
               <div className="text-[11px] font-medium tracking-[0.1em] uppercase text-white/55 mt-0.5">Stars</div>
             </div>
             <div>
-              <div className="font-display text-[32px] font-bold leading-none text-white">80+</div>
+              <div className="font-display text-[32px] font-bold leading-none text-white">130+</div>
               <div className="text-[11px] font-medium tracking-[0.1em] uppercase text-white/55 mt-0.5">Reviews</div>
             </div>
           </div>
