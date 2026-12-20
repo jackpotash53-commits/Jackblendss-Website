@@ -20,7 +20,7 @@ export default function ReviewsMarquee() {
             What Clients Say
           </p>
           <h2 className="font-display text-[28px] md:text-[clamp(34px,8vw,52px)] font-bold uppercase text-black mt-1.5">
-            80+ Five-Star Reviews
+            130+ Five-Star Reviews
           </h2>
         </div>
         <div className="flex gap-2.5 flex-wrap pb-1">
